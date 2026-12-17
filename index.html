@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Книжковий Рай — затишна бібліотека для читання, навчання та натхнення.">
+  <title>Книжковий Рай | Бібліотека для натхнення</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="section-main" id="home">
+    <nav class="nav container" aria-label="Головна навігація">
+      <a class="brand" href="#home"><span class="brand-mark">КР</span> Книжковий Рай</a>
+      <div class="nav-links"><a href="#about">Про нас</a><a href="#collection">Колекція</a><a href="#contact">Контакти</a></div>
+    </nav>
+    <div class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Місце, де живуть історії</p>
+        <h1 class="section-main-title">Книжковий<br><em>Рай</em></h1>
+        <h2 class="section-main-subtitle">Відкрий для себе наступну чудову книгу</h2>
+        <a class="section-main-button" href="#collection">Дізнатися більше <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Стос книг та чашка кави" role="img"><div class="sun"></div><div class="book-stack"><i></i><i></i><i></i></div><div class="cup">☕</div></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="second-section container" id="about">
+      <div class="library-card"><div class="library-window">⌂</div><div class="library-shelf"></div></div>
+      <div class="second-section-info">
+        <p class="section-subtitle">Ласкаво просимо до книжкового раю</p>
+        <h2 class="section-title">Про нашу бібліотеку</h2>
+        <p class="second-section-text">Ласкаво просимо до нашої бібліотеки, де ви знайдете широкий вибір книг для будь-якого віку та вподобань. Приходьте та насолоджуйтеся читанням у затишній атмосфері.</p>
+        <p class="second-section-name"><span class="second-section-name2">Іван Іваненко</span> — засновник Книжкового Раю</p>
+      </div>
+    </section>
+
+    <section class="third-section" id="collection">
+      <div class="container section-heading"><p class="section-subtitle">Рекомендовані книги</p><h2 class="section-title">Наша колекція</h2><p class="section-intro">Історії, до яких хочеться повертатися знову і знову.</p></div>
+      <div class="third-section-books container">
+        <article class="third-section-book"><div class="book-cover cover-one"><span>Маленький<br>принц</span></div><h3 class="book-title">Маленький принц</h3><p class="book-author">Антуан де Сент-Екзюпері</p><p class="book-price">150 грн</p></article>
+        <article class="third-section-book"><div class="book-cover cover-two"><span>1984</span></div><h3 class="book-title">1984</h3><p class="book-author">Джордж Орвелл</p><p class="book-price">220 грн</p></article>
+        <article class="third-section-book"><div class="book-cover cover-three"><span>Тіні<br>забутих<br>предків</span></div><h3 class="book-title">Тіні забутих предків</h3><p class="book-author">Михайло Коцюбинський</p><p class="book-price">180 грн</p></article>
+        <article class="third-section-book"><div class="book-cover cover-four"><span>Атлант<br>розправив<br>плечі</span></div><h3 class="book-title">Атлант розправив плечі</h3><p class="book-author">Айн Ренд</p><p class="book-price">290 грн</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact"><div class="container footer-inner"><div class="footer-copy"><p class="section-subtitle">Книжковий Рай</p><h2 class="section-title footer-title">Приєднуйтесь до нашої спільноти</h2><p class="footer-text"><span class="footer-text-main">Підпишіться на нашу розсилку, щоб отримувати останні новини про новинки, ексклюзивні пропозиції та багато іншого.</span><br>Для запитів: (+380) 123-456-789<br>м. Київ, вул. Книжкова, 7</p></div><form class="footer-form"><label class="form-title" for="name">Ім’я</label><input type="text" id="name" class="form-input" placeholder="Ваше ім’я" required><label class="form-title" for="email">Електронна пошта</label><input type="email" id="email" class="form-input" placeholder="you@example.com" required><label class="form-title" for="phone">Телефон</label><input type="tel" id="phone" class="form-input" placeholder="+380 ..."><button class="footer-button" type="submit">Підписатися</button><p class="form-success" aria-live="polite"></p></form></div><div class="footer-bottom">© 2024 Книжковий Рай · Читайте. Мрійте. Живіть.</div></footer>
+  <script>document.querySelector('.footer-form').addEventListener('submit', e => { e.preventDefault(); e.currentTarget.querySelector('.form-success').textContent = 'Дякуємо! Ви успішно підписалися.'; e.currentTarget.reset(); });</script>
+</body>
+</html>
